@@ -12,7 +12,6 @@
 
 An end-to-end pipeline for a containerised NGINX static site. Source code is built and checked by GitHub Actions, the image is published to GitHub Container Registry (GHCR), deployed to a HashiCorp Nomad cluster (with Consul for service registration and health checks), and its logs are shipped to Grafana Loki through Promtail and explored in Grafana.
 
-The web app itself was written from scratch for this assessment. It is a single static page showing my name, the assessment date, and a build identifier injected at image build time.
 
 ###  Architecture
 
