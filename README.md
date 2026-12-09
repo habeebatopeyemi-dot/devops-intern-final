@@ -275,7 +275,7 @@ LogQL query that isolates NGINX access log lines with a 404:
 
 Full details (how the stack was started, labels, queries, results, and problems with fixes) are in [monitoring/loki_setup.md](monitoring/loki_setup.md).
 
-## 11. Troubleshooting
+## Troubleshooting
 
 Failures I hit while building this:
 
